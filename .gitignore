@@ -12,6 +12,8 @@
 
 # testing
 /coverage
+/playwright-report
+/test-results
 
 # next.js
 /.next/
@@ -35,6 +37,17 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# local tools and generated deploy output
+.claude/
+.playwright-mcp/
+.open-next/
+.wrangler/
+
+# private keys and signing material
+*.jks
+*.keystore
+key.properties
 
 # typescript
 *.tsbuildinfo
